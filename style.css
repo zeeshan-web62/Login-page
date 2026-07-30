@@ -1,0 +1,150 @@
+/* Body Styling */
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:linear-gradient(135deg, #667eea, #764ba2);
+    /* font-family: sans-serif; */
+}
+
+/* Login Box */
+.login-box {
+    width: 350px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+label{
+    display:block;
+    margin-bottom: 5px;
+    margin-top : 15px;
+    font-weight: bold;
+     
+}
+
+
+input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    
+}
+.password-box {
+    position: relative;
+}
+.password-box input {
+    padding-right:40px;
+}
+
+#togglePassword {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+/* remove the clear button in password box */
+input::-ms-reveal,
+input::-ms-clear {
+    display: none;
+}
+
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.remember{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.options a{
+    text-decoration: none;
+    color: blue;
+    font-size: 14px;
+}
+
+.options a:hover{
+    text-decoration: underline;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background-color:blue;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+button:hover{
+    background-color:darkblue;
+}
+
+.divider{
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.divider::before,
+.divider::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ccc;
+}
+
+.divider span{
+    margin: 0 10px;
+}
+
+
+.social-icons {
+   display: flex;
+   gap: 10px;
+   margin-top : 15px;
+
+}
+ 
+.social-icons button{
+  flex : 1;
+  /* border-radius: 6px; */
+}
+
+.signup-text{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.signup-text a{
+    text-decoration: none;
+    font-weight: bold;
+    color: blue;
+}
+
+.signup-text a:hover{
+    text-decoration: underline;
+}
+
+.error {
+    border : 2px solid red;
+    
+}
